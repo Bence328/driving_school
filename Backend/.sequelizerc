@@ -1,0 +1,16 @@
+const path = require('path');
+
+require("dotenv").config(
+{
+  quiet: true,
+  path: path.resolve(__dirname, ".env"),
+});
+
+const basePath = path.resolve(__dirname, "api", "db");
+
+module.exports =
+{
+  config: path.resolve(basePath, "config", "config.js"),
+  'seeders-path': path.resolve(basePath, "seeders"),
+  'migrations-path': path.resolve(basePath, "migrations"),
+};

@@ -1,4 +1,4 @@
-const { fn, col } = require("sequelize");
+const { fn, col, literal } = require("sequelize");
 
 class LessonRepository {
     constructor(model) {

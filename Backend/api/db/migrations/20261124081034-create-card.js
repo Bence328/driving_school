@@ -19,6 +19,11 @@ module.exports = {
         allowNull: false,
         primaryKey: true
       },
+      expiry_date: {
+        type: Sequelize.STRING,
+        allowNull: false,
+        primaryKey: true
+      },
 
       studentId:
       {

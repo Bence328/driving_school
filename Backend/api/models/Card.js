@@ -21,6 +21,11 @@ module.exports = (sequelize) => {
                 allowNull: false,
                 primaryKey: true
             },
+            expiry_date: {
+                type: DataTypes.STRING,
+                allowNull: false,
+                primaryKey: true
+            },
         },
         {
             sequelize,

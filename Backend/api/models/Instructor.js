@@ -1,9 +1,9 @@
 const {Model, DataTypes} = require("sequelize");
 
 module.exports = (sequelize) => {
-    class Insturctor extends Model {};
+    class Instructor extends Model {};
 
-    Insturctor.init
+    Instructor.init
     (
         {
             ID: {
@@ -50,5 +50,5 @@ module.exports = (sequelize) => {
         }
     )
 
-    return Insturctor;
+    return Instructor;
 }
